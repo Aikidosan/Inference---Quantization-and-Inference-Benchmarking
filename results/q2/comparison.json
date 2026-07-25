@@ -1,0 +1,40 @@
+{
+  "bf16": {
+    "weights_gib": NaN,
+    "profiles": {
+      "synchronous": {
+        "ttft_ms_median": 21.52538299560547,
+        "itl_ms_median": 6.041792327282476,
+        "output_toks_per_s_mean": 163.89230169063654,
+        "req_latency_s_median": 1.5623033046722412,
+        "rps_mean": 0.6333333333333333
+      },
+      "throughput": {
+        "ttft_ms_median": 337.9545211791992,
+        "itl_ms_median": 8.82262529111376,
+        "output_toks_per_s_mean": 5829.830701492245,
+        "req_latency_s_median": 2.5942001342773438,
+        "rps_mean": 23.46666666666666
+      }
+    }
+  },
+  "fp8": {
+    "weights_gib": NaN,
+    "profiles": {
+      "synchronous": {
+        "ttft_ms_median": 25.383949279785156,
+        "itl_ms_median": 4.186042149861653,
+        "output_toks_per_s_mean": 234.54653864715118,
+        "req_latency_s_median": 1.0929882526397705,
+        "rps_mean": 0.9
+      },
+      "throughput": {
+        "ttft_ms_median": 297.03283309936523,
+        "itl_ms_median": 6.321879929187251,
+        "output_toks_per_s_mean": 8033.644392791394,
+        "req_latency_s_median": 1.9349076747894287,
+        "rps_mean": 31.999999999999993
+      }
+    }
+  }
+}
